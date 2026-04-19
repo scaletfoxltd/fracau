@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - FRACAU Integrated Services Limited</title>
+    <meta name="description" content="Get in touch with FRACAU for your oil and gas project needs.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">F</span>
+                <span class="logo-text">FRACAU</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Contact Us</h1>
+            <p class="page-subtitle">Let's Build the Future of Energy Together</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <span class="section-label">Get In Touch</span>
+                    <h2 class="section-title">Start Your Project Today</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 3rem; line-height: 1.8;">Whether you need a comprehensive oil and gas solution or have questions about our services, our team is ready to assist you. Reach out today and let's discuss how we can support your energy infrastructure needs.</p>
+
+                    <div class="contact-info-card">
+                        <h3>📍 Head Office</h3>
+                        <p>Nigeria<br>
+                        (Exact address to be provided)</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3>📞 Phone</h3>
+                        <p>+234 XXX XXX XXXX<br>
+                        Monday - Friday: 8:00 AM - 6:00 PM</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3>✉️ Email</h3>
+                        <p>General Inquiries: info@fracau.ng<br>
+                        Project Quotes: projects@fracau.ng</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3>⏱️ Response Time</h3>
+                        <p>We typically respond to all inquiries within 24 hours during business days.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <div style="background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 3rem;">
+                        <h3 style="font-family: 'Orbitron', sans-serif; font-size: 1.5rem; margin-bottom: 2rem;">Send Us a Message</h3>
+                        
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="john@company.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+234 XXX XXX XXXX">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" name="company" placeholder="Your Company">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Service Interest</label>
+                                <select id="service" name="service">
+                                    <option value="">Select a service</option>
+                                    <option value="oilgas">Oil & Gas Services</option>
+                                    <option value="offshore">Offshore Operations</option>
+                                    <option value="environmental">Environmental Management</option>
+                                    <option value="realestate">Real Estate Development</option>
+                                    <option value="general">General Inquiry</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" required placeholder="Tell us about your project or inquiry..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section style="padding: 0; margin: 6rem 0;">
+        <div style="width: 100%; height: 400px; background: var(--bg-card); display: flex; align-items: center; justify-content: center; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div style="text-align: center; color: var(--text-muted);">
+                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" style="margin-bottom: 1rem; opacity: 0.5;">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/>
+                </svg>
+                <p style="font-size: 1.1rem;">Interactive Map Will Be Integrated Here</p>
+                <p style="font-size: 0.9rem; margin-top: 0.5rem;">Google Maps integration showing office location</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Prefer to Call?</h2>
+                <p class="cta-text">Speak directly with our team to discuss your project requirements and get immediate answers.</p>
+                <div class="cta-buttons">
+                    <a href="tel:+234" class="btn btn-primary btn-large">Call Us Now</a>
+                    <a href="services.html" class="btn btn-secondary btn-large">View Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">F</span>
+                        <span class="logo-text">FRACAU</span>
+                    </div>
+                    <p class="footer-description">Leading provider of integrated oil and gas services across Nigeria, delivering excellence in every project.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#oilgas">Oil & Gas Services</a></li>
+                        <li><a href="services.html#offshore">Offshore Operations</a></li>
+                        <li><a href="services.html#environmental">Environmental Management</a></li>
+                        <li><a href="services.html#realestate">Real Estate</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>📍 Nigeria</li>
+                        <li>📞 +234 XXX XXX XXXX</li>
+                        <li>✉️ info@fracau.ng</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FRACAU Integrated Services Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
